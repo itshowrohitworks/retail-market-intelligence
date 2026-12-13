@@ -22,6 +22,40 @@ data/raw/
 data/processed/
 outputs/
 
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# IDE
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Generated data and outputs
+data/raw/
+data/processed/
+outputs/
+
+
 # Distribution / packaging
 .Python
 build/

@@ -9,6 +9,7 @@ description = "An end-to-end retail market intelligence and demand forecasting p
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
+    "fastapi>=0.168.0",
     "jupyterlab>=4.6.7",
     "matplotlib>=3.11.2",
     "numpy>=2.5.5",
@@ -22,6 +23,7 @@ dependencies = [
     "seaborn>=0.13.2",
     "sqlalchemy>=2.1.10",
     "statsmodels>=0.15.0",
+    "uvicorn[standard]>=0.56.0",
 ]
 
 [dependency-groups]
