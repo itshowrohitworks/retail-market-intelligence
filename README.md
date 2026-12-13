@@ -200,7 +200,7 @@ frontend/
 ├── public/
 ├── src/
 │   ├── components/
-│   │   ├── Sidebar.jsx
+│   │   ├── SideBar.jsx
 │   │   ├── StatCard.jsx
 │   │   ├── SalesChart.jsx
 │   │   └── ForecastChart.jsx
