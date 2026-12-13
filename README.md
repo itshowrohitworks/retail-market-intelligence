@@ -73,6 +73,7 @@ src/retail_market_intelligence/
 
 notebooks/
 └── 01_census_data_exploration.ipynb
+└── 02_Inspect_Measurement_Code.ipynb
 
 data/processed/
 outputs/charts/
